@@ -3,26 +3,27 @@ layout: default
 title: Home
 ---
 
-I am a Senior Machine Learning Engineer at **Haleon** with 10+ years of experience building production ML systems, competitive machine learning pipelines, and agentic AI architectures.
+I am Vijai K. Mathew, a Senior Machine Learning Engineer at **Haleon** in Bengaluru, with 10+ years of experience building production ML systems and MLOps.
 
-I have been active on [Kaggle](https://www.kaggle.com/vijaikm) since 2016, focusing on high-precision tabular ensembles, LLM fine-tuning, and multi-agent simulation environments.
+I have competed on [Kaggle](https://www.kaggle.com/vijaikm) since 2016, mostly in tabular, NLP and simulation competitions.
 
 ---
 
 More writing on my [blog](/blog/).
 
-### Selected Work & Highlights
+### Selected public work
 
-- **Kaggriculture (Peak #1, 3,094.0 Elo)** — Published winner-tier agentic strategy and released the 500+ match replay corpus ([DOI: 10.34740/kaggle/w/126323](https://doi.org/10.34740/kaggle/w/126323), [Bronze Medal Dataset](https://www.kaggle.com/datasets/vijaikm/kaggriculture-match-replay-corpus), [GitHub](https://github.com/VijaiKMathew/kaggriculture)).
-- **Kaggle S6E10 Airline Satisfaction (0.95869 CV ROC AUC)** — High-throughput tabular pipeline and baseline model ([GitHub](https://github.com/VijaiKMathew/kaggle-s6e10-airline-satisfaction)).
-- **K12 Math Misconception Detection** — DeBERTa and Qwen ensemble for educational misconception classification ([GitHub](https://github.com/VijaiKMathew/k12-math-misconception-detection)).
-- **Orbit Wars** — Multi-agent / reinforcement learning simulation environment ([GitHub](https://github.com/VijaiKMathew/orbit-wars)).
+- **Kaggriculture (3,094 Elo peak public rating)**: multi-agent simulation agent, with a published writeup and a 500+ match replay dataset ([DOI: 10.34740/kaggle/w/126323](https://doi.org/10.34740/kaggle/w/126323), [dataset](https://www.kaggle.com/datasets/vijaikm/kaggriculture-match-replay-corpus), [GitHub](https://github.com/VijaiKMathew/kaggriculture)).
+- **Kaggle S6E10 Airline Satisfaction (private LB 0.96238, rank 220 / 3,747, top 6%)**: reproducible tabular stacking pipeline ([GitHub](https://github.com/VijaiKMathew/kaggle-s6e10-airline-satisfaction)).
+- **Gemma 4 Developer Agent**: declarative SWE-agent harness with tests and CI ([GitHub](https://github.com/VijaiKMathew/gemma-4-developer-agent)).
+- **K-12 Math Misconception Detection (public LB 0.62483)**: Qwen2.5 and DeBERTa ensemble for misconception classification ([GitHub](https://github.com/VijaiKMathew/k12-math-misconception-detection)).
+- **Orbit Wars (rank 2,175 / 4,319)**: analytical intercept geometry and vectorized rollouts for a game-AI simulation ([GitHub](https://github.com/VijaiKMathew/orbit-wars)).
 
 <details>
-  <summary>Core Technical Stack</summary>
+  <summary>Technical stack</summary>
   <ul>
-    <li><strong>Languages &amp; Systems:</strong> Python, Rust, uv, Polars, Docker, Kubernetes</li>
-    <li><strong>ML &amp; Deep Learning:</strong> PyTorch, JAX, LightGBM, CatBoost, Scikit-Learn</li>
-    <li><strong>LLM &amp; Agentic Inference:</strong> vLLM, TensorRT-LLM, Ray, LangGraph</li>
+    <li><strong>Languages and tools:</strong> Python, SQL, uv, Polars, Docker</li>
+    <li><strong>ML:</strong> PyTorch, JAX, LightGBM, CatBoost, XGBoost, scikit-learn</li>
+    <li><strong>MLOps and cloud:</strong> Azure, Databricks, MLflow, Kubernetes</li>
   </ul>
 </details>
