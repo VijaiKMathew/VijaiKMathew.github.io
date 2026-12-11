@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+    <meta name="description" content="{{ site.description }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="masthead__inner">
+        <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <nav class="site-nav">
+          <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-wrapper">
+      <aside class="sidebar">
+        <img class="avatar" src="https://github.com/{{ site.author.github }}.png" alt="{{ site.author.name }}">
+        <h2 class="author-name">{{ site.author.name }}</h2>
+        <p class="author-bio">{{ site.author.bio }}</p>
+        <p class="author-location">{{ site.author.location }}</p>
+        <ul class="author-links">
+          <li><a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.kaggle.com/{{ site.author.kaggle }}" target="_blank" rel="noopener">Kaggle</a></li>
+          <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </aside>
+
+      <main class="content">
+        {{ content }}
+      </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>&copy; {{ site.time | date: '%Y' }} {{ site.author.name }}</span>
+      </div>
+    </footer>
+  </body>
+</html>

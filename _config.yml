@@ -1,0 +1,14 @@
+title: Vijai Mathew
+description: Senior Machine Learning Engineer
+url: "https://vijaikmathew.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /blog/:title/
+
+author:
+  name: Vijai Mathew
+  bio: Senior Machine Learning Engineer @ Haleon
+  location: Bengaluru, India
+  github: VijaiKMathew
+  kaggle: vijaikm
+  linkedin: vijaikmathew
