@@ -15,7 +15,7 @@ More writing on my [blog](/blog/).
 
 - **Kaggriculture (3,094 Elo peak public rating)**: multi-agent simulation agent, with a published writeup and a 500+ match replay dataset ([DOI: 10.34740/kaggle/w/126323](https://doi.org/10.34740/kaggle/w/126323), [dataset](https://www.kaggle.com/datasets/vijaikm/kaggriculture-match-replay-corpus), [GitHub](https://github.com/VijaiKMathew/kaggriculture)).
 - **Kaggle S6E10 Airline Satisfaction (private LB 0.96238, rank 220 / 3,747, top 6%)**: reproducible tabular stacking pipeline ([GitHub](https://github.com/VijaiKMathew/kaggle-s6e10-airline-satisfaction)).
-- **Gemma 4 Developer Agent**: declarative SWE-agent harness with tests and CI ([GitHub](https://github.com/VijaiKMathew/gemma-4-developer-agent)).
+- **Gemma 4 Developer Agent**: declarative SWE-agent harness, best public LB 0.18 ([GitHub](https://github.com/VijaiKMathew/gemma-4-developer-agent)).
 - **K-12 Math Misconception Detection (public LB 0.62483)**: Qwen2.5 and DeBERTa ensemble for misconception classification ([GitHub](https://github.com/VijaiKMathew/k12-math-misconception-detection)).
 - **Orbit Wars (rank 2,175 / 4,319)**: analytical intercept geometry and vectorized rollouts for a game-AI simulation ([GitHub](https://github.com/VijaiKMathew/orbit-wars)).
 
