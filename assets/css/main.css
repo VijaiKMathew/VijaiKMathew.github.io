@@ -178,3 +178,7 @@ details ul {
     height: 100px;
   }
 }
+
+.content table { width: 100%; border-collapse: collapse; display: block; overflow-x: auto; }
+.content th, .content td { text-align: left; vertical-align: top; padding: 0.5rem 0.75rem; border-bottom: 1px solid #ddd; }
+.content summary { cursor: pointer; padding: 0.4rem 0; }
